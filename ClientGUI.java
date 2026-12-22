@@ -514,7 +514,7 @@ public class ClientGUI extends JFrame {
         String[] files = {"mac.png", "sephora.png", "huda_beauty.png", "fenty_beauty.png", "dior.png", "rare_beauty.png"};
         String[] names = {"MAC", "SEPHORA", "HUDA BEAUTY", "FENTY BEAUTY", "DIOR", "RARE BEAUTY"};
         if (level < 1 || level > files.length) return;
-        String path = System.getProperty("user.home") + "/Documents/GitHub/IT328/images/" + files[level-1];
+        String path = "images/" + files[level-1];
         File f = new File(path);
         if (f.exists()) {
             ImageIcon icon = new ImageIcon(path);
